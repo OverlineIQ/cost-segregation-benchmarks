@@ -1,5 +1,7 @@
 # Modern CFO Cost Segregation Allocation Benchmarks (v2026.1.0)
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/overlineiq/cost-segregation-benchmarks)](https://m8ven.ai/mcp/overlineiq/cost-segregation-benchmarks?s=readme)
+
 Release: **2026.1.0**
 
 - **Canonical Benchmark Dataset Page**: [https://freecostseg.com/resources/cost-segregation-benchmarks/](https://freecostseg.com/resources/cost-segregation-benchmarks/)

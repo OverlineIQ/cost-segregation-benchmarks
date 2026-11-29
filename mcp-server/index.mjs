@@ -17,6 +17,7 @@ const TOOLS = [
   {
     name: 'lookup_cost_segregation_benchmark',
     description: 'Look up MACRS 5-year, 15-year, total accelerated, and 27.5/39-year long-life allocation bands for any of the 45 commercial or residential property types. Source: https://freecostseg.com/resources/cost-segregation-benchmarks/',
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     inputSchema: {
       type: 'object',
       properties: {
@@ -29,6 +30,7 @@ const TOOLS = [
   {
     name: 'get_property_type_benchmark',
     description: 'Retrieve the exact MACRS 5-year, 15-year, accelerated, and long-life allocation band record for a specific property type.',
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     inputSchema: {
       type: 'object',
       properties: {
@@ -41,6 +43,7 @@ const TOOLS = [
   {
     name: 'estimate_cost_segregation_benefit',
     description: 'Estimate preliminary 5-year, 15-year, and total accelerated first-year bonus depreciation dollar ranges for a property purchase price and land allocation percentage.',
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     inputSchema: {
       type: 'object',
       properties: {
@@ -57,6 +60,7 @@ const TOOLS = [
   {
     name: 'list_property_type_benchmarks',
     description: 'List all 45 property-type MACRS allocation bands, optionally filtered by real estate asset class category.',
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     inputSchema: {
       type: 'object',
       properties: {
@@ -68,6 +72,7 @@ const TOOLS = [
   {
     name: 'compare_property_types',
     description: 'Compare MACRS 5-year, 15-year, and total accelerated depreciation bands side-by-side between two property types.',
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     inputSchema: {
       type: 'object',
       properties: {
@@ -81,6 +86,7 @@ const TOOLS = [
   {
     name: 'get_asset_class_summary',
     description: 'Return aggregated MACRS 5-year, 15-year, accelerated, and long-life allocation envelopes across all 7 real estate asset classes.',
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     inputSchema: {
       type: 'object',
       properties: {
@@ -92,6 +98,7 @@ const TOOLS = [
   {
     name: 'get_methodology_and_citations',
     description: 'Return dataset provenance, CC BY 4.0 attribution requirements, Zenodo DOI metadata, and IRS Audit Techniques Guide planning boundaries.',
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     inputSchema: {
       type: 'object',
       properties: {},
@@ -243,6 +250,11 @@ if (process.argv.includes('--selftest')) {
   if (initRes?.result?.serverInfo?.name !== 'cost-segregation-benchmarks-mcp') throw new Error('selftest initialize failed');
   const listRes = handleJsonRpc({ jsonrpc: '2.0', id: 2, method: 'tools/list' });
   if (listRes?.result?.tools?.length !== 7) throw new Error('selftest expected 7 tools');
+  for (const tool of listRes.result.tools) {
+    if (tool.annotations?.readOnlyHint !== true || tool.annotations?.destructiveHint !== false) {
+      throw new Error(`selftest missing read-only annotations on ${tool.name}`);
+    }
+  }
   const lookupRes = handleJsonRpc({
     jsonrpc: '2.0',
     id: 3,
