@@ -251,7 +251,12 @@ if (process.argv.includes('--selftest')) {
   const listRes = handleJsonRpc({ jsonrpc: '2.0', id: 2, method: 'tools/list' });
   if (listRes?.result?.tools?.length !== 7) throw new Error('selftest expected 7 tools');
   for (const tool of listRes.result.tools) {
-    if (tool.annotations?.readOnlyHint !== true || tool.annotations?.destructiveHint !== false) {
+    if (
+      tool.annotations?.readOnlyHint !== true ||
+      tool.annotations?.destructiveHint !== false ||
+      tool.annotations?.idempotentHint !== true ||
+      tool.annotations?.openWorldHint !== false
+    ) {
       throw new Error(`selftest missing read-only annotations on ${tool.name}`);
     }
   }
@@ -283,8 +288,23 @@ if (process.argv.includes('--selftest')) {
       return res.end(JSON.stringify({ error: 'Method not allowed' }));
     }
     let raw = '';
-    req.on('data', (c) => { raw += c; });
+    let bytes = 0;
+    let oversized = false;
+    req.on('data', (c) => {
+      bytes += c.length;
+      if (bytes > 65536) {
+        if (!oversized) {
+          oversized = true;
+          res.writeHead(413, { 'content-type': 'application/json' });
+          res.end(JSON.stringify({ jsonrpc: '2.0', id: null, error: { code: -32600, message: 'request too large' } }));
+          req.destroy();
+        }
+        return;
+      }
+      raw += c;
+    });
     req.on('end', () => {
+      if (oversized) return;
       try {
         const reply = handleJsonRpc(JSON.parse(raw));
         if (!reply) {
