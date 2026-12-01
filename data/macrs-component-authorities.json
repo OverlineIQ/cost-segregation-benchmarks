@@ -6,7 +6,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "required_attribution": "Modern CFO (freecostseg.com), CC BY 4.0",
   "description": "Public IRC Section 168, Rev. Proc. 87-56, and IRS Cost Segregation ATG asset-class reference table mapping building and site components to 5-year, 7-year, 15-year, and long-life classes.",
-  "row_count": 25,
+  "row_count": 40,
   "rows": [
     {
       "component": "Removable / Non-Structural Cabinets & Millwork",
@@ -214,6 +214,141 @@
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.11 Office Furniture",
       "relative_weight_tier": "Commercial Tier 2",
       "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Movable / Portable Storage Sheds",
+      "category": "Accessory Structures",
+      "macrs_recovery_period": "7-Year",
+      "rev_proc_87_56_class": "00.11",
+      "irs_authority": "IRC Sec. 168(e)(3)(C); Non-permanent movable outbuildings",
+      "relative_weight_tier": "Overlooked 7-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Office Appliances & Breakroom Equipment",
+      "category": "Equipment",
+      "macrs_recovery_period": "7-Year",
+      "rev_proc_87_56_class": "00.11",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.11 Office Fixtures",
+      "relative_weight_tier": "Commercial 7-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Ceiling Fans & Decorative Accent Lighting",
+      "category": "Specialty Electrical",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "IRS Cost Segregation ATG; Decorative & non-structural fixtures",
+      "relative_weight_tier": "Common 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Security Systems, Access Control & Intercom/Sound",
+      "category": "Low-Voltage Systems",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "IRS Cost Segregation ATG; Tangible Personal Property",
+      "relative_weight_tier": "Common 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Specialty HVAC - Dryer Vents & Dedicated Exhaust",
+      "category": "Specialty Mechanical",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "IRS ATG; Dedicated venting serving Sec. 1245 appliances",
+      "relative_weight_tier": "Overlooked 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Emergency Generators (Standby / Non-Structural)",
+      "category": "Specialty Electrical",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 57.0; Dedicated backup power",
+      "relative_weight_tier": "Overlooked 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Entry Canopies & Decorative Building Signage",
+      "category": "Exterior Specialties",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "Whiteco Industries Factors; Removable exterior signage/canopies",
+      "relative_weight_tier": "Overlooked 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Interior Half Walls & Non-Load-Bearing Partitions",
+      "category": "Interior Finishes",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "Hospital Corp. of America; Removable interior partitions",
+      "relative_weight_tier": "Overlooked 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Access Flooring & Raised Computer Floors",
+      "category": "Interior Finishes",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "IRS Cost Segregation ATG; Modular raised flooring",
+      "relative_weight_tier": "Commercial 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Exterior Equipment Concrete Pads (HVAC / Generator)",
+      "category": "Site Improvements",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "00.3",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
+      "relative_weight_tier": "Overlooked 15-Year Land Improvement",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Wood Decks, Pergolas & Outdoor Living Structures",
+      "category": "Site Improvements",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "00.3",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
+      "relative_weight_tier": "Common 15-Year Land Improvement",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Retaining Walls & Site Earthwork",
+      "category": "Site Improvements",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "00.3",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
+      "relative_weight_tier": "Common 15-Year Land Improvement",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Dumpster Enclosures & Loading Area Concrete",
+      "category": "Site Improvements",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "00.3",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
+      "relative_weight_tier": "Commercial 15-Year Land Improvement",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Parking Lot Striping, Curbs, Barriers & Steel Bollards",
+      "category": "Site Improvements",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "00.3",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
+      "relative_weight_tier": "Commercial 15-Year Land Improvement",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Site Mailboxes, Fire Pits & Artificial Turf",
+      "category": "Site Improvements",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "00.3",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
+      "relative_weight_tier": "Overlooked 15-Year Land Improvement",
+      "recapture_code_section": "Sec. 1250"
     },
     {
       "component": "Security Cameras, Access Control & Data Cabling",
