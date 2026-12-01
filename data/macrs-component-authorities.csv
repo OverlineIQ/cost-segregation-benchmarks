@@ -1,41 +1,41 @@
-component,category,macrs_recovery_period,rev_proc_87_56_class,irs_authority,relative_weight_tier,recapture_code_section
-Removable / Non-Structural Cabinets & Millwork,Interior Finishes,5-Year,57.0,IRC Sec. 168; Hospital Corp. of America v. Commissioner (non-structural only),Primary 5-Year Personal Property,Sec. 1245
-Wood Laminate & Vinyl Flooring,Interior Finishes,5-Year,57.0,IRC Sec. 168; Rev. Proc. 87-56 Asset Class 57.0,Primary 5-Year Personal Property,Sec. 1245
-Carpeting (Tack-Strip / Removable),Interior Finishes,5-Year,57.0,IRS Cost Segregation ATG; Rev. Proc. 87-56 Class 57.0,Primary 5-Year Personal Property,Sec. 1245
-Wood Flooring (Non-Structural / Removable),Interior Finishes,5-Year,57.0,IRS Cost Segregation ATG; Hospital Corp. of America,Primary 5-Year Personal Property,Sec. 1245
-Kitchen & Laundry Appliances,Equipment,5-Year,57.0,IRC Sec. 168(e)(3)(B); Rev. Proc. 87-56 Class 57.0,Core 5-Year Personal Property,Sec. 1245
-Driveways & Asphalt/Concrete Paving,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Core 15-Year Land Improvement,Sec. 1250
-Decorative Trim & Moldings,Interior Finishes,5-Year,57.0,IRS Cost Segregation ATG; Whiteco Industries Factors,Core 5-Year Personal Property,Sec. 1245
-Specialty Kitchen & Laundry Plumbing,Specialty Plumbing,5-Year,57.0,IRS ATG; Dedicated branch lines serving Sec. 1245 equipment,Core 5-Year Personal Property,Sec. 1245
-Dedicated Appliance Electrical Circuits,Specialty Electrical,5-Year,57.0,Scott Paper Co. v. Commissioner; IRS Cost Segregation ATG,Secondary 5-Year Personal Property,Sec. 1245
-Exterior Fencing & Perimeter Gates,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250
-"Sidewalks, Curbs & Walkways",Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250
-Swimming Pools & Pool Decking,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 (when present),Secondary 15-Year Land Improvement,Sec. 1250
-Window Treatments & Blinds,Furnishings,5-Year,57.0,IRS Cost Segregation ATG; Tangible Personal Property,Secondary 5-Year Personal Property,Sec. 1245
-Brick & Stone Exterior Paving / Patios,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250
-Decorative Fireplaces & Surrounds,Interior Specialties,5-Year,57.0,IRS Cost Segregation ATG; Non-structural decorative unit,Secondary 5-Year Personal Property,Sec. 1245
-"Landscaping, Shrubbery & Irrigation",Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250
-Site Pole Lighting & Signage,Site Improvements,15-Year,00.3,Whiteco Industries v. Commissioner; Asset Class 00.3,Secondary 15-Year Land Improvement,Sec. 1250
-Storm Drainage & Detention Ponds,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250
-Qualified Improvement Property (QIP),Commercial Interior,15-Year,QIP,IRC Sec. 168(e)(6) & 168(e)(3)(E)(vii) (Nonresidential),Commercial Tier 1,Sec. 1250
-Car Wash Tunnel & Motor Fuel Outlet Shell,Specialty Commercial,15-Year,57.1,IRC Sec. 168(e)(3)(E)(iii); Rev. Proc. 97-10,Specialty Tier 1,Sec. 1250
-"Car Wash Conveyor, Blowers & Water Skids",Specialty Equipment,5-Year,57.0,Rev. Proc. 87-56 Asset Class 57.0,Specialty Tier 1,Sec. 1245
-Medical/Dental Dedicated Vacuum & Gas Lines,Specialty MEP,5-Year,57.0,Hospital Corp. of America; Asset Class 57.0,Specialty Tier 1,Sec. 1245
-Office Furniture & Movable Partitions,Furnishings,7-Year,00.11,Rev. Proc. 87-56 Asset Class 00.11 Office Furniture,Commercial Tier 2,Sec. 1245
-Movable / Portable Storage Sheds,Accessory Structures,7-Year,00.11,IRC Sec. 168(e)(3)(C); Non-permanent movable outbuildings,Overlooked 7-Year Personal Property,Sec. 1245
-Office Appliances & Breakroom Equipment,Equipment,7-Year,00.11,Rev. Proc. 87-56 Asset Class 00.11 Office Fixtures,Commercial 7-Year Personal Property,Sec. 1245
-Ceiling Fans & Decorative Accent Lighting,Specialty Electrical,5-Year,57.0,IRS Cost Segregation ATG; Decorative & non-structural fixtures,Common 5-Year Personal Property,Sec. 1245
-"Security Systems, Access Control & Intercom/Sound",Low-Voltage Systems,5-Year,57.0,IRS Cost Segregation ATG; Tangible Personal Property,Common 5-Year Personal Property,Sec. 1245
-Specialty HVAC - Dryer Vents & Dedicated Exhaust,Specialty Mechanical,5-Year,57.0,IRS ATG; Dedicated venting serving Sec. 1245 appliances,Overlooked 5-Year Personal Property,Sec. 1245
-Emergency Generators (Standby / Non-Structural),Specialty Electrical,5-Year,57.0,Rev. Proc. 87-56 Asset Class 57.0; Dedicated backup power,Overlooked 5-Year Personal Property,Sec. 1245
-Entry Canopies & Decorative Building Signage,Exterior Specialties,5-Year,57.0,Whiteco Industries Factors; Removable exterior signage/canopies,Overlooked 5-Year Personal Property,Sec. 1245
-Interior Half Walls & Non-Load-Bearing Partitions,Interior Finishes,5-Year,57.0,Hospital Corp. of America; Removable interior partitions,Overlooked 5-Year Personal Property,Sec. 1245
-Access Flooring & Raised Computer Floors,Interior Finishes,5-Year,57.0,IRS Cost Segregation ATG; Modular raised flooring,Commercial 5-Year Personal Property,Sec. 1245
-Exterior Equipment Concrete Pads (HVAC / Generator),Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Overlooked 15-Year Land Improvement,Sec. 1250
-"Wood Decks, Pergolas & Outdoor Living Structures",Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Common 15-Year Land Improvement,Sec. 1250
-Retaining Walls & Site Earthwork,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Common 15-Year Land Improvement,Sec. 1250
-Dumpster Enclosures & Loading Area Concrete,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Commercial 15-Year Land Improvement,Sec. 1250
-"Parking Lot Striping, Curbs, Barriers & Steel Bollards",Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Commercial 15-Year Land Improvement,Sec. 1250
-"Site Mailboxes, Fire Pits & Artificial Turf",Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Overlooked 15-Year Land Improvement,Sec. 1250
-"Security Cameras, Access Control & Data Cabling",Low-Voltage Systems,5-Year,57.0,IRS Cost Segregation ATG; Tangible Personal Property,Commercial Tier 2,Sec. 1245
-"Structural Shell, Roof, Foundation & General HVAC",Building Structure,27.5-Year / 39-Year,Real Property,IRC Sec. 168(c) Residential / Nonresidential Real Property,Long-Life Remainder,Sec. 1250
+component,category,macrs_recovery_period,rev_proc_87_56_class,irs_authority,relative_weight_tier,recapture_code_section,typical_installed_cost_range
+Removable / Non-Structural Cabinets & Millwork,Interior Finishes,5-Year,57.0,IRC Sec. 168; Hospital Corp. of America v. Commissioner (non-structural only),Primary 5-Year Personal Property,Sec. 1245,$200 to $650 / linear ft ($8K-$35K / kitchen)
+Wood Laminate & Vinyl Flooring,Interior Finishes,5-Year,57.0,IRC Sec. 168; Rev. Proc. 87-56 Asset Class 57.0,Primary 5-Year Personal Property,Sec. 1245,$4 to $12 / sq ft installed
+Carpeting (Tack-Strip / Removable),Interior Finishes,5-Year,57.0,IRS Cost Segregation ATG; Rev. Proc. 87-56 Class 57.0,Primary 5-Year Personal Property,Sec. 1245,$3 to $9 / sq ft installed
+Wood Flooring (Non-Structural / Removable),Interior Finishes,5-Year,57.0,IRS Cost Segregation ATG; Hospital Corp. of America,Primary 5-Year Personal Property,Sec. 1245,$8 to $18 / sq ft installed
+Kitchen & Laundry Appliances,Equipment,5-Year,57.0,IRC Sec. 168(e)(3)(B); Rev. Proc. 87-56 Class 57.0,Core 5-Year Personal Property,Sec. 1245,"$3,500 to $15,000+ / residential package"
+Driveways & Asphalt/Concrete Paving,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Core 15-Year Land Improvement,Sec. 1250,$5 to $15 / sq ft ($4K-$20K+ / driveway)
+Decorative Trim & Moldings,Interior Finishes,5-Year,57.0,IRS Cost Segregation ATG; Whiteco Industries Factors,Core 5-Year Personal Property,Sec. 1245,$5 to $16 / linear ft installed
+Specialty Kitchen & Laundry Plumbing,Specialty Plumbing,5-Year,57.0,IRS ATG; Dedicated branch lines serving Sec. 1245 equipment,Core 5-Year Personal Property,Sec. 1245,"$1,200 to $4,500 / dedicated hookup group"
+Dedicated Appliance Electrical Circuits,Specialty Electrical,5-Year,57.0,Scott Paper Co. v. Commissioner; IRS Cost Segregation ATG,Secondary 5-Year Personal Property,Sec. 1245,"$350 to $1,500 / dedicated circuit"
+Exterior Fencing & Perimeter Gates,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250,$25 to $85 / linear ft installed
+"Sidewalks, Curbs & Walkways",Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250,$8 to $20 / sq ft (curbs $20-$55 / LF)
+Swimming Pools & Pool Decking,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 (when present),Secondary 15-Year Land Improvement,Sec. 1250,"$35,000 to $110,000+ / in-ground pool"
+Window Treatments & Blinds,Furnishings,5-Year,57.0,IRS Cost Segregation ATG; Tangible Personal Property,Secondary 5-Year Personal Property,Sec. 1245,$100 to $450 / window opening
+Brick & Stone Exterior Paving / Patios,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250,$15 to $40 / sq ft installed
+Decorative Fireplaces & Surrounds,Interior Specialties,5-Year,57.0,IRS Cost Segregation ATG; Non-structural decorative unit,Secondary 5-Year Personal Property,Sec. 1245,"$2,500 to $9,000 / decorative unit"
+"Landscaping, Shrubbery & Irrigation",Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250,"$3,000 to $25,000+ / site package"
+Site Pole Lighting & Signage,Site Improvements,15-Year,00.3,Whiteco Industries v. Commissioner; Asset Class 00.3,Secondary 15-Year Land Improvement,Sec. 1250,"$1,500 to $6,500 / pole fixture"
+Storm Drainage & Detention Ponds,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250,"$5,000 to $50,000+ / site system"
+Qualified Improvement Property (QIP),Commercial Interior,15-Year,QIP,IRC Sec. 168(e)(6) & 168(e)(3)(E)(vii) (Nonresidential),Commercial Tier 1,Sec. 1250,$40 to $150+ / sq ft interior buildout
+Car Wash Tunnel & Motor Fuel Outlet Shell,Specialty Commercial,15-Year,57.1,IRC Sec. 168(e)(3)(E)(iii); Rev. Proc. 97-10,Specialty Tier 1,Sec. 1250,$150 to $350+ / sq ft specialized shell
+"Car Wash Conveyor, Blowers & Water Skids",Specialty Equipment,5-Year,57.0,Rev. Proc. 87-56 Asset Class 57.0,Specialty Tier 1,Sec. 1245,"$250,000 to $900,000+ / tunnel package"
+Medical/Dental Dedicated Vacuum & Gas Lines,Specialty MEP,5-Year,57.0,Hospital Corp. of America; Asset Class 57.0,Specialty Tier 1,Sec. 1245,"$15,000 to $75,000+ / clinical suite"
+Office Furniture & Movable Partitions,Furnishings,7-Year,00.11,Rev. Proc. 87-56 Asset Class 00.11 Office Furniture,Commercial Tier 2,Sec. 1245,"$1,500 to $5,000 / workstation"
+Movable / Portable Storage Sheds,Accessory Structures,7-Year,00.11,IRC Sec. 168(e)(3)(C); Non-permanent movable outbuildings,Overlooked 7-Year Personal Property,Sec. 1245,"$1,500 to $8,500 / movable unit"
+Office Appliances & Breakroom Equipment,Equipment,7-Year,00.11,Rev. Proc. 87-56 Asset Class 00.11 Office Fixtures,Commercial 7-Year Personal Property,Sec. 1245,"$1,000 to $6,000 / breakroom suite"
+Ceiling Fans & Decorative Accent Lighting,Specialty Electrical,5-Year,57.0,IRS Cost Segregation ATG; Decorative & non-structural fixtures,Common 5-Year Personal Property,Sec. 1245,$250 to $900 / fixture installed
+"Security Systems, Access Control & Intercom/Sound",Low-Voltage Systems,5-Year,57.0,IRS Cost Segregation ATG; Tangible Personal Property,Common 5-Year Personal Property,Sec. 1245,"$1,500 to $12,000+ / system"
+Specialty HVAC - Dryer Vents & Dedicated Exhaust,Specialty Mechanical,5-Year,57.0,IRS ATG; Dedicated venting serving Sec. 1245 appliances,Overlooked 5-Year Personal Property,Sec. 1245,"$300 to $1,200 / dedicated vent run"
+Emergency Generators (Standby / Non-Structural),Specialty Electrical,5-Year,57.0,Rev. Proc. 87-56 Asset Class 57.0; Dedicated backup power,Overlooked 5-Year Personal Property,Sec. 1245,"$7,500 to $30,000+ / standby unit"
+Entry Canopies & Decorative Building Signage,Exterior Specialties,5-Year,57.0,Whiteco Industries Factors; Removable exterior signage/canopies,Overlooked 5-Year Personal Property,Sec. 1245,"$2,000 to $15,000+ / assembly"
+Interior Half Walls & Non-Load-Bearing Partitions,Interior Finishes,5-Year,57.0,Hospital Corp. of America; Removable interior partitions,Overlooked 5-Year Personal Property,Sec. 1245,$45 to $130 / linear ft installed
+Access Flooring & Raised Computer Floors,Interior Finishes,5-Year,57.0,IRS Cost Segregation ATG; Modular raised flooring,Commercial 5-Year Personal Property,Sec. 1245,$18 to $45 / sq ft installed
+Exterior Equipment Concrete Pads (HVAC / Generator),Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Overlooked 15-Year Land Improvement,Sec. 1250,"$400 to $2,500 / concrete pad"
+"Wood Decks, Pergolas & Outdoor Living Structures",Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Common 15-Year Land Improvement,Sec. 1250,$30 to $75 / sq ft ($6K-$30K+ / deck)
+Retaining Walls & Site Earthwork,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Common 15-Year Land Improvement,Sec. 1250,$35 to $110 / face sq ft
+Dumpster Enclosures & Loading Area Concrete,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Commercial 15-Year Land Improvement,Sec. 1250,"$4,500 to $18,000 / enclosure"
+"Parking Lot Striping, Curbs, Barriers & Steel Bollards",Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Commercial 15-Year Land Improvement,Sec. 1250,"$450 to $1,500 / bollard; $1K-$6K striping"
+"Site Mailboxes, Fire Pits & Artificial Turf",Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Overlooked 15-Year Land Improvement,Sec. 1250,"$300-$1,500 mailbox; $8-$18/sf turf; $2K-$8K pit"
+"Security Cameras, Access Control & Data Cabling",Low-Voltage Systems,5-Year,57.0,IRS Cost Segregation ATG; Tangible Personal Property,Commercial Tier 2,Sec. 1245,$200 to $650 / drop or camera point
+"Structural Shell, Roof, Foundation & General HVAC",Building Structure,27.5-Year / 39-Year,Real Property,IRC Sec. 168(c) Residential / Nonresidential Real Property,Long-Life Remainder,Sec. 1250,Remaining ~60% to 80% of depreciable basis

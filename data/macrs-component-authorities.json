@@ -15,7 +15,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "IRC Sec. 168; Hospital Corp. of America v. Commissioner (non-structural only)",
       "relative_weight_tier": "Primary 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$200 to $650 / linear ft ($8K-$35K / kitchen)"
     },
     {
       "component": "Wood Laminate & Vinyl Flooring",
@@ -24,7 +25,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "IRC Sec. 168; Rev. Proc. 87-56 Asset Class 57.0",
       "relative_weight_tier": "Primary 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$4 to $12 / sq ft installed"
     },
     {
       "component": "Carpeting (Tack-Strip / Removable)",
@@ -33,7 +35,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "IRS Cost Segregation ATG; Rev. Proc. 87-56 Class 57.0",
       "relative_weight_tier": "Primary 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$3 to $9 / sq ft installed"
     },
     {
       "component": "Wood Flooring (Non-Structural / Removable)",
@@ -42,7 +45,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "IRS Cost Segregation ATG; Hospital Corp. of America",
       "relative_weight_tier": "Primary 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$8 to $18 / sq ft installed"
     },
     {
       "component": "Kitchen & Laundry Appliances",
@@ -51,7 +55,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "IRC Sec. 168(e)(3)(B); Rev. Proc. 87-56 Class 57.0",
       "relative_weight_tier": "Core 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$3,500 to $15,000+ / residential package"
     },
     {
       "component": "Driveways & Asphalt/Concrete Paving",
@@ -60,7 +65,8 @@
       "rev_proc_87_56_class": "00.3",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
       "relative_weight_tier": "Core 15-Year Land Improvement",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$5 to $15 / sq ft ($4K-$20K+ / driveway)"
     },
     {
       "component": "Decorative Trim & Moldings",
@@ -69,7 +75,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "IRS Cost Segregation ATG; Whiteco Industries Factors",
       "relative_weight_tier": "Core 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$5 to $16 / linear ft installed"
     },
     {
       "component": "Specialty Kitchen & Laundry Plumbing",
@@ -78,7 +85,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "IRS ATG; Dedicated branch lines serving Sec. 1245 equipment",
       "relative_weight_tier": "Core 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$1,200 to $4,500 / dedicated hookup group"
     },
     {
       "component": "Dedicated Appliance Electrical Circuits",
@@ -87,7 +95,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "Scott Paper Co. v. Commissioner; IRS Cost Segregation ATG",
       "relative_weight_tier": "Secondary 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$350 to $1,500 / dedicated circuit"
     },
     {
       "component": "Exterior Fencing & Perimeter Gates",
@@ -96,7 +105,8 @@
       "rev_proc_87_56_class": "00.3",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
       "relative_weight_tier": "Secondary 15-Year Land Improvement",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$25 to $85 / linear ft installed"
     },
     {
       "component": "Sidewalks, Curbs & Walkways",
@@ -105,7 +115,8 @@
       "rev_proc_87_56_class": "00.3",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
       "relative_weight_tier": "Secondary 15-Year Land Improvement",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$8 to $20 / sq ft (curbs $20-$55 / LF)"
     },
     {
       "component": "Swimming Pools & Pool Decking",
@@ -114,7 +125,8 @@
       "rev_proc_87_56_class": "00.3",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 (when present)",
       "relative_weight_tier": "Secondary 15-Year Land Improvement",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$35,000 to $110,000+ / in-ground pool"
     },
     {
       "component": "Window Treatments & Blinds",
@@ -123,7 +135,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "IRS Cost Segregation ATG; Tangible Personal Property",
       "relative_weight_tier": "Secondary 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$100 to $450 / window opening"
     },
     {
       "component": "Brick & Stone Exterior Paving / Patios",
@@ -132,7 +145,8 @@
       "rev_proc_87_56_class": "00.3",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
       "relative_weight_tier": "Secondary 15-Year Land Improvement",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$15 to $40 / sq ft installed"
     },
     {
       "component": "Decorative Fireplaces & Surrounds",
@@ -141,7 +155,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "IRS Cost Segregation ATG; Non-structural decorative unit",
       "relative_weight_tier": "Secondary 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$2,500 to $9,000 / decorative unit"
     },
     {
       "component": "Landscaping, Shrubbery & Irrigation",
@@ -150,7 +165,8 @@
       "rev_proc_87_56_class": "00.3",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
       "relative_weight_tier": "Secondary 15-Year Land Improvement",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$3,000 to $25,000+ / site package"
     },
     {
       "component": "Site Pole Lighting & Signage",
@@ -159,7 +175,8 @@
       "rev_proc_87_56_class": "00.3",
       "irs_authority": "Whiteco Industries v. Commissioner; Asset Class 00.3",
       "relative_weight_tier": "Secondary 15-Year Land Improvement",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$1,500 to $6,500 / pole fixture"
     },
     {
       "component": "Storm Drainage & Detention Ponds",
@@ -168,7 +185,8 @@
       "rev_proc_87_56_class": "00.3",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
       "relative_weight_tier": "Secondary 15-Year Land Improvement",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$5,000 to $50,000+ / site system"
     },
     {
       "component": "Qualified Improvement Property (QIP)",
@@ -177,7 +195,8 @@
       "rev_proc_87_56_class": "QIP",
       "irs_authority": "IRC Sec. 168(e)(6) & 168(e)(3)(E)(vii) (Nonresidential)",
       "relative_weight_tier": "Commercial Tier 1",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$40 to $150+ / sq ft interior buildout"
     },
     {
       "component": "Car Wash Tunnel & Motor Fuel Outlet Shell",
@@ -186,7 +205,8 @@
       "rev_proc_87_56_class": "57.1",
       "irs_authority": "IRC Sec. 168(e)(3)(E)(iii); Rev. Proc. 97-10",
       "relative_weight_tier": "Specialty Tier 1",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$150 to $350+ / sq ft specialized shell"
     },
     {
       "component": "Car Wash Conveyor, Blowers & Water Skids",
@@ -195,7 +215,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 57.0",
       "relative_weight_tier": "Specialty Tier 1",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$250,000 to $900,000+ / tunnel package"
     },
     {
       "component": "Medical/Dental Dedicated Vacuum & Gas Lines",
@@ -204,7 +225,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "Hospital Corp. of America; Asset Class 57.0",
       "relative_weight_tier": "Specialty Tier 1",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$15,000 to $75,000+ / clinical suite"
     },
     {
       "component": "Office Furniture & Movable Partitions",
@@ -213,7 +235,8 @@
       "rev_proc_87_56_class": "00.11",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.11 Office Furniture",
       "relative_weight_tier": "Commercial Tier 2",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$1,500 to $5,000 / workstation"
     },
     {
       "component": "Movable / Portable Storage Sheds",
@@ -222,7 +245,8 @@
       "rev_proc_87_56_class": "00.11",
       "irs_authority": "IRC Sec. 168(e)(3)(C); Non-permanent movable outbuildings",
       "relative_weight_tier": "Overlooked 7-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$1,500 to $8,500 / movable unit"
     },
     {
       "component": "Office Appliances & Breakroom Equipment",
@@ -231,7 +255,8 @@
       "rev_proc_87_56_class": "00.11",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.11 Office Fixtures",
       "relative_weight_tier": "Commercial 7-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$1,000 to $6,000 / breakroom suite"
     },
     {
       "component": "Ceiling Fans & Decorative Accent Lighting",
@@ -240,7 +265,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "IRS Cost Segregation ATG; Decorative & non-structural fixtures",
       "relative_weight_tier": "Common 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$250 to $900 / fixture installed"
     },
     {
       "component": "Security Systems, Access Control & Intercom/Sound",
@@ -249,7 +275,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "IRS Cost Segregation ATG; Tangible Personal Property",
       "relative_weight_tier": "Common 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$1,500 to $12,000+ / system"
     },
     {
       "component": "Specialty HVAC - Dryer Vents & Dedicated Exhaust",
@@ -258,7 +285,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "IRS ATG; Dedicated venting serving Sec. 1245 appliances",
       "relative_weight_tier": "Overlooked 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$300 to $1,200 / dedicated vent run"
     },
     {
       "component": "Emergency Generators (Standby / Non-Structural)",
@@ -267,7 +295,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 57.0; Dedicated backup power",
       "relative_weight_tier": "Overlooked 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$7,500 to $30,000+ / standby unit"
     },
     {
       "component": "Entry Canopies & Decorative Building Signage",
@@ -276,7 +305,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "Whiteco Industries Factors; Removable exterior signage/canopies",
       "relative_weight_tier": "Overlooked 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$2,000 to $15,000+ / assembly"
     },
     {
       "component": "Interior Half Walls & Non-Load-Bearing Partitions",
@@ -285,7 +315,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "Hospital Corp. of America; Removable interior partitions",
       "relative_weight_tier": "Overlooked 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$45 to $130 / linear ft installed"
     },
     {
       "component": "Access Flooring & Raised Computer Floors",
@@ -294,7 +325,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "IRS Cost Segregation ATG; Modular raised flooring",
       "relative_weight_tier": "Commercial 5-Year Personal Property",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$18 to $45 / sq ft installed"
     },
     {
       "component": "Exterior Equipment Concrete Pads (HVAC / Generator)",
@@ -303,7 +335,8 @@
       "rev_proc_87_56_class": "00.3",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
       "relative_weight_tier": "Overlooked 15-Year Land Improvement",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$400 to $2,500 / concrete pad"
     },
     {
       "component": "Wood Decks, Pergolas & Outdoor Living Structures",
@@ -312,7 +345,8 @@
       "rev_proc_87_56_class": "00.3",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
       "relative_weight_tier": "Common 15-Year Land Improvement",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$30 to $75 / sq ft ($6K-$30K+ / deck)"
     },
     {
       "component": "Retaining Walls & Site Earthwork",
@@ -321,7 +355,8 @@
       "rev_proc_87_56_class": "00.3",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
       "relative_weight_tier": "Common 15-Year Land Improvement",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$35 to $110 / face sq ft"
     },
     {
       "component": "Dumpster Enclosures & Loading Area Concrete",
@@ -330,7 +365,8 @@
       "rev_proc_87_56_class": "00.3",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
       "relative_weight_tier": "Commercial 15-Year Land Improvement",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$4,500 to $18,000 / enclosure"
     },
     {
       "component": "Parking Lot Striping, Curbs, Barriers & Steel Bollards",
@@ -339,7 +375,8 @@
       "rev_proc_87_56_class": "00.3",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
       "relative_weight_tier": "Commercial 15-Year Land Improvement",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$450 to $1,500 / bollard; $1K-$6K striping"
     },
     {
       "component": "Site Mailboxes, Fire Pits & Artificial Turf",
@@ -348,7 +385,8 @@
       "rev_proc_87_56_class": "00.3",
       "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
       "relative_weight_tier": "Overlooked 15-Year Land Improvement",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "$300-$1,500 mailbox; $8-$18/sf turf; $2K-$8K pit"
     },
     {
       "component": "Security Cameras, Access Control & Data Cabling",
@@ -357,7 +395,8 @@
       "rev_proc_87_56_class": "57.0",
       "irs_authority": "IRS Cost Segregation ATG; Tangible Personal Property",
       "relative_weight_tier": "Commercial Tier 2",
-      "recapture_code_section": "Sec. 1245"
+      "recapture_code_section": "Sec. 1245",
+      "typical_installed_cost_range": "$200 to $650 / drop or camera point"
     },
     {
       "component": "Structural Shell, Roof, Foundation & General HVAC",
@@ -366,7 +405,8 @@
       "rev_proc_87_56_class": "Real Property",
       "irs_authority": "IRC Sec. 168(c) Residential / Nonresidential Real Property",
       "relative_weight_tier": "Long-Life Remainder",
-      "recapture_code_section": "Sec. 1250"
+      "recapture_code_section": "Sec. 1250",
+      "typical_installed_cost_range": "Remaining ~60% to 80% of depreciable basis"
     }
   ]
 }
