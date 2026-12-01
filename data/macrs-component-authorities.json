@@ -1,0 +1,237 @@
+{
+  "dataset_id": "modern-cfo-macrs-component-authorities",
+  "name": "IRS MACRS Cost Segregation Component Classification & Audit Authority Table",
+  "version": "2026.1.0",
+  "generated_at": "2026-12-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "required_attribution": "Modern CFO (freecostseg.com), CC BY 4.0",
+  "description": "Public IRC Section 168, Rev. Proc. 87-56, and IRS Cost Segregation ATG asset-class reference table mapping building and site components to 5-year, 7-year, 15-year, and long-life classes.",
+  "row_count": 25,
+  "rows": [
+    {
+      "component": "Removable / Non-Structural Cabinets & Millwork",
+      "category": "Interior Finishes",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "IRC Sec. 168; Hospital Corp. of America v. Commissioner (non-structural only)",
+      "relative_weight_tier": "Primary 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Wood Laminate & Vinyl Flooring",
+      "category": "Interior Finishes",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "IRC Sec. 168; Rev. Proc. 87-56 Asset Class 57.0",
+      "relative_weight_tier": "Primary 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Carpeting (Tack-Strip / Removable)",
+      "category": "Interior Finishes",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "IRS Cost Segregation ATG; Rev. Proc. 87-56 Class 57.0",
+      "relative_weight_tier": "Primary 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Wood Flooring (Non-Structural / Removable)",
+      "category": "Interior Finishes",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "IRS Cost Segregation ATG; Hospital Corp. of America",
+      "relative_weight_tier": "Primary 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Kitchen & Laundry Appliances",
+      "category": "Equipment",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "IRC Sec. 168(e)(3)(B); Rev. Proc. 87-56 Class 57.0",
+      "relative_weight_tier": "Core 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Driveways & Asphalt/Concrete Paving",
+      "category": "Site Improvements",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "00.3",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
+      "relative_weight_tier": "Core 15-Year Land Improvement",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Decorative Trim & Moldings",
+      "category": "Interior Finishes",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "IRS Cost Segregation ATG; Whiteco Industries Factors",
+      "relative_weight_tier": "Core 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Specialty Kitchen & Laundry Plumbing",
+      "category": "Specialty Plumbing",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "IRS ATG; Dedicated branch lines serving Sec. 1245 equipment",
+      "relative_weight_tier": "Core 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Dedicated Appliance Electrical Circuits",
+      "category": "Specialty Electrical",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "Scott Paper Co. v. Commissioner; IRS Cost Segregation ATG",
+      "relative_weight_tier": "Secondary 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Exterior Fencing & Perimeter Gates",
+      "category": "Site Improvements",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "00.3",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
+      "relative_weight_tier": "Secondary 15-Year Land Improvement",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Sidewalks, Curbs & Walkways",
+      "category": "Site Improvements",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "00.3",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
+      "relative_weight_tier": "Secondary 15-Year Land Improvement",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Swimming Pools & Pool Decking",
+      "category": "Site Improvements",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "00.3",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 (when present)",
+      "relative_weight_tier": "Secondary 15-Year Land Improvement",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Window Treatments & Blinds",
+      "category": "Furnishings",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "IRS Cost Segregation ATG; Tangible Personal Property",
+      "relative_weight_tier": "Secondary 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Brick & Stone Exterior Paving / Patios",
+      "category": "Site Improvements",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "00.3",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
+      "relative_weight_tier": "Secondary 15-Year Land Improvement",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Decorative Fireplaces & Surrounds",
+      "category": "Interior Specialties",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "IRS Cost Segregation ATG; Non-structural decorative unit",
+      "relative_weight_tier": "Secondary 5-Year Personal Property",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Landscaping, Shrubbery & Irrigation",
+      "category": "Site Improvements",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "00.3",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
+      "relative_weight_tier": "Secondary 15-Year Land Improvement",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Site Pole Lighting & Signage",
+      "category": "Site Improvements",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "00.3",
+      "irs_authority": "Whiteco Industries v. Commissioner; Asset Class 00.3",
+      "relative_weight_tier": "Secondary 15-Year Land Improvement",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Storm Drainage & Detention Ponds",
+      "category": "Site Improvements",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "00.3",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.3 Land Improvements",
+      "relative_weight_tier": "Secondary 15-Year Land Improvement",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Qualified Improvement Property (QIP)",
+      "category": "Commercial Interior",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "QIP",
+      "irs_authority": "IRC Sec. 168(e)(6) & 168(e)(3)(E)(vii) (Nonresidential)",
+      "relative_weight_tier": "Commercial Tier 1",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Car Wash Tunnel & Motor Fuel Outlet Shell",
+      "category": "Specialty Commercial",
+      "macrs_recovery_period": "15-Year",
+      "rev_proc_87_56_class": "57.1",
+      "irs_authority": "IRC Sec. 168(e)(3)(E)(iii); Rev. Proc. 97-10",
+      "relative_weight_tier": "Specialty Tier 1",
+      "recapture_code_section": "Sec. 1250"
+    },
+    {
+      "component": "Car Wash Conveyor, Blowers & Water Skids",
+      "category": "Specialty Equipment",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 57.0",
+      "relative_weight_tier": "Specialty Tier 1",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Medical/Dental Dedicated Vacuum & Gas Lines",
+      "category": "Specialty MEP",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "Hospital Corp. of America; Asset Class 57.0",
+      "relative_weight_tier": "Specialty Tier 1",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Office Furniture & Movable Partitions",
+      "category": "Furnishings",
+      "macrs_recovery_period": "7-Year",
+      "rev_proc_87_56_class": "00.11",
+      "irs_authority": "Rev. Proc. 87-56 Asset Class 00.11 Office Furniture",
+      "relative_weight_tier": "Commercial Tier 2",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Security Cameras, Access Control & Data Cabling",
+      "category": "Low-Voltage Systems",
+      "macrs_recovery_period": "5-Year",
+      "rev_proc_87_56_class": "57.0",
+      "irs_authority": "IRS Cost Segregation ATG; Tangible Personal Property",
+      "relative_weight_tier": "Commercial Tier 2",
+      "recapture_code_section": "Sec. 1245"
+    },
+    {
+      "component": "Structural Shell, Roof, Foundation & General HVAC",
+      "category": "Building Structure",
+      "macrs_recovery_period": "27.5-Year / 39-Year",
+      "rev_proc_87_56_class": "Real Property",
+      "irs_authority": "IRC Sec. 168(c) Residential / Nonresidential Real Property",
+      "relative_weight_tier": "Long-Life Remainder",
+      "recapture_code_section": "Sec. 1250"
+    }
+  ]
+}

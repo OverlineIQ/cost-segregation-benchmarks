@@ -1,0 +1,522 @@
+{
+  "dataset_id": "modern-cfo-state-bonus-conformity",
+  "name": "50-State Bonus Depreciation Conformity & Real Estate Tax Matrix",
+  "version": "2026.1.0",
+  "generated_at": "2026-12-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "required_attribution": "Modern CFO (freecostseg.com), CC BY 4.0",
+  "description": "Public statutory bonus depreciation conformity, state income tax rates, and property tax benchmarks across all 50 U.S. states.",
+  "row_count": 51,
+  "rows": [
+    {
+      "state": "Alabama",
+      "abbreviation": "AL",
+      "slug": "alabama",
+      "state_income_tax_rate": "2% - 5%",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "0.38%",
+      "bonus_depreciation_note": "Alabama uses rolling IRC conformity and fully conforms to federal bonus depreciation under \u00a7168(k). The state already provided 100% R&E expensing independently. Combined federal and state benefits flow through cleanly.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-alabama/"
+    },
+    {
+      "state": "Alaska",
+      "abbreviation": "AK",
+      "slug": "alaska",
+      "state_income_tax_rate": "0%",
+      "bonus_depreciation_conformity": "No State Income Tax",
+      "property_tax_rate": "1.04%",
+      "bonus_depreciation_note": "Alaska levies no individual state income tax, so cost segregation benefits for individual and pass-through real estate investors are federal. Entity-level C-corporations generally follow rolling IRC conformity except specific oil and gas regimes.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-alaska/"
+    },
+    {
+      "state": "Arizona",
+      "abbreviation": "AZ",
+      "slug": "arizona",
+      "state_income_tax_rate": "2.5% flat",
+      "bonus_depreciation_conformity": "Partial Conformity",
+      "property_tax_rate": "0.51%",
+      "bonus_depreciation_note": "Arizona decouples from federal IRC 168(k) bonus depreciation for C-corporations, while individual income taxpayers add back federal bonus depreciation and claim a statutory 50% Arizona bonus subtraction modification (A.R.S. 43-1021 and 43-1022).",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-arizona/"
+    },
+    {
+      "state": "Arkansas",
+      "abbreviation": "AR",
+      "slug": "arkansas",
+      "state_income_tax_rate": "4.4% top rate",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "0.57%",
+      "bonus_depreciation_note": "Arkansas decouples from federal IRC 168(k) bonus depreciation (Ark. Code Ann. 26-51-428). Cost segregation delivers full federal bonus acceleration while shifting Arkansas state basis into shorter 5, 7, and 15-year MACRS schedules.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-arkansas/"
+    },
+    {
+      "state": "California",
+      "abbreviation": "CA",
+      "slug": "california",
+      "state_income_tax_rate": "1% - 13.3%",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "0.71%",
+      "bonus_depreciation_note": "California does NOT conform to federal bonus depreciation. This means cost segregation accelerates federal depreciation but California taxes remain on standard schedules. Strategic planning is critical here.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-california/"
+    },
+    {
+      "state": "Colorado",
+      "abbreviation": "CO",
+      "slug": "colorado",
+      "state_income_tax_rate": "4.4% flat",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "0.49%",
+      "bonus_depreciation_note": "Colorado fully conforms to federal bonus depreciation rules.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-colorado/"
+    },
+    {
+      "state": "Connecticut",
+      "abbreviation": "CT",
+      "slug": "connecticut",
+      "state_income_tax_rate": "2% - 6.99%",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "1.96%",
+      "bonus_depreciation_note": "Connecticut uses rolling IRC conformity but has decoupled from federal bonus depreciation under \u00a7168(k). Cost segregation accelerates federal depreciation, but Connecticut requires standard MACRS schedules at the state level. The high state tax rate makes the federal benefit particularly valuable.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-connecticut/"
+    },
+    {
+      "state": "Delaware",
+      "abbreviation": "DE",
+      "slug": "delaware",
+      "state_income_tax_rate": "2.2% - 6.6%",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "0.53%",
+      "bonus_depreciation_note": "Delaware uses rolling IRC conformity and fully conforms to federal bonus depreciation under \u00a7168(k). Both federal and state benefits are available, making cost segregation straightforward.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-delaware/"
+    },
+    {
+      "state": "District of Columbia",
+      "abbreviation": "DC",
+      "slug": "district-of-columbia",
+      "state_income_tax_rate": "4% - 10.75%",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "0.57%",
+      "bonus_depreciation_note": "The District of Columbia uses rolling IRC conformity but has decoupled from federal bonus depreciation under \u00a7168(k). Federal cost segregation benefits are fully available, but DC follows standard MACRS schedules for its own income tax.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-district-of-columbia/"
+    },
+    {
+      "state": "Florida",
+      "abbreviation": "FL",
+      "slug": "florida",
+      "state_income_tax_rate": "0%",
+      "bonus_depreciation_conformity": "No State Income Tax",
+      "property_tax_rate": "0.80%",
+      "bonus_depreciation_note": "Florida levies no individual state income tax, so individual and pass-through real estate investors capture pure federal tax acceleration. C-corporations subject to Florida corporate income tax historically add back federal bonus depreciation and deduct it ratably over seven years.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-florida/"
+    },
+    {
+      "state": "Georgia",
+      "abbreviation": "GA",
+      "slug": "georgia",
+      "state_income_tax_rate": "5.19% flat",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "0.83%",
+      "bonus_depreciation_note": "Georgia decouples from federal IRC 168(k) bonus depreciation (O.C.G.A. 48-7-21 and 48-7-27). Investors claim full federal bonus depreciation on Year 1 federal returns and accelerate Georgia state deductions across standard 5, 7, and 15-year MACRS lives.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-georgia/"
+    },
+    {
+      "state": "Hawaii",
+      "abbreviation": "HI",
+      "slug": "hawaii",
+      "state_income_tax_rate": "1.4% - 11%",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "0.27%",
+      "bonus_depreciation_note": "Hawaii uses static IRC conformity and has historically decoupled from federal bonus depreciation under \u00a7168(k). Cost segregation accelerates federal depreciation, but Hawaii follows standard MACRS schedules at the state level. The high state tax rate (up to 11%) makes careful planning essential.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-hawaii/"
+    },
+    {
+      "state": "Idaho",
+      "abbreviation": "ID",
+      "slug": "idaho",
+      "state_income_tax_rate": "5.3% flat",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "0.49%",
+      "bonus_depreciation_note": "Idaho decouples from federal IRC 168(k) bonus depreciation (Idaho Code 63-3022O). Investors receive full federal bonus acceleration while taking shorter 5, 7, and 15-year standard MACRS schedules on Idaho returns.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-idaho/"
+    },
+    {
+      "state": "Illinois",
+      "abbreviation": "IL",
+      "slug": "illinois",
+      "state_income_tax_rate": "4.95% flat",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "2.07%",
+      "bonus_depreciation_note": "Illinois uses rolling IRC conformity but has decoupled from federal bonus depreciation under \u00a7168(k). Cost segregation accelerates federal depreciation, but Illinois follows standard MACRS schedules at the state level. The flat 4.95% state rate and high property taxes make strategic planning important.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-illinois/"
+    },
+    {
+      "state": "Indiana",
+      "abbreviation": "IN",
+      "slug": "indiana",
+      "state_income_tax_rate": "2.95% flat",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "0.75%",
+      "bonus_depreciation_note": "Indiana decouples from federal IRC 168(k) bonus depreciation (Ind. Code 6-3-1-3.5), requiring a state bonus addback and standard MACRS recovery. Cost segregation still accelerates Indiana state deductions from 27.5 or 39 years into 5, 7, and 15-year lives.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-indiana/"
+    },
+    {
+      "state": "Iowa",
+      "abbreviation": "IA",
+      "slug": "iowa",
+      "state_income_tax_rate": "3.8% flat",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "1.43%",
+      "bonus_depreciation_note": "Iowa fully conforms to federal IRC 168(k) bonus depreciation via rolling Internal Revenue Code conformity for tax years beginning on or after January 1, 2021 (Iowa Code 422.7 and 422.35). Qualified property acquired and placed in service after January 19, 2025 receives 100% bonus depreciation on both federal and Iowa returns.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-iowa/"
+    },
+    {
+      "state": "Kansas",
+      "abbreviation": "KS",
+      "slug": "kansas",
+      "state_income_tax_rate": "5.2% - 5.58%",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "1.33%",
+      "bonus_depreciation_note": "Kansas uses rolling IRC conformity and fully conforms to federal bonus depreciation under \u00a7168(k). Both federal and state benefits are available.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-kansas/"
+    },
+    {
+      "state": "Kentucky",
+      "abbreviation": "KY",
+      "slug": "kentucky",
+      "state_income_tax_rate": "3.5% flat",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "0.80%",
+      "bonus_depreciation_note": "Kentucky uses static IRC conformity (current date) but has decoupled from federal bonus depreciation under \u00a7168(k). Federal benefits are fully available, but Kentucky follows standard MACRS schedules at the state level. The state recently reduced its flat rate to 3.5% in 2026.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-kentucky/"
+    },
+    {
+      "state": "Louisiana",
+      "abbreviation": "LA",
+      "slug": "louisiana",
+      "state_income_tax_rate": "3% flat",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "0.51%",
+      "bonus_depreciation_note": "Louisiana allows full expensing at the state level independently of federal policy, so the state deduction holds regardless of federal changes. This makes Louisiana one of the most favorable states for cost segregation. The federal rate itself branches on acquisition date: 100% for qualified property acquired and placed in service after January 19, 2025, and 40% for property acquired before January 20, 2025 and placed in service in 2025.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-louisiana/"
+    },
+    {
+      "state": "Maine",
+      "abbreviation": "ME",
+      "slug": "maine",
+      "state_income_tax_rate": "5.8% - 7.15%",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "1.09%",
+      "bonus_depreciation_note": "Maine uses static IRC conformity (lagged) and has historically not conformed to the current version of federal bonus depreciation under \u00a7168(k). Federal benefits are available, but Maine follows its own depreciation schedules until conformity is updated.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-maine/"
+    },
+    {
+      "state": "Maryland",
+      "abbreviation": "MD",
+      "slug": "maryland",
+      "state_income_tax_rate": "2% - 6.5% (+ county taxes up to ~3.2%)",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "0.99%",
+      "bonus_depreciation_note": "Maryland uses rolling IRC conformity but has decoupled from federal bonus depreciation under \u00a7168(k). Federal benefits are fully available, but Maryland follows standard MACRS schedules at the state level. County income taxes (averaging ~2.4% of AGI) add to the combined benefit.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-maryland/"
+    },
+    {
+      "state": "Massachusetts",
+      "abbreviation": "MA",
+      "slug": "massachusetts",
+      "state_income_tax_rate": "5% (9% on income >$1M)",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "1.15%",
+      "bonus_depreciation_note": "Massachusetts uses rolling IRC conformity but has decoupled from federal bonus depreciation under \u00a7168(k). Federal benefits are fully available. The state's \"millionaire's tax\" surcharge of 4% on income over $1M (bringing the top rate to 9%) makes cost segregation particularly valuable for high-income investors.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-massachusetts/"
+    },
+    {
+      "state": "Michigan",
+      "abbreviation": "MI",
+      "slug": "michigan",
+      "state_income_tax_rate": "4.25% flat",
+      "bonus_depreciation_conformity": "Partial Conformity",
+      "property_tax_rate": "1.32%",
+      "bonus_depreciation_note": "Michigan individual income tax starts from federal AGI (allowing pass-through bonus flow-through), whereas the 6% Michigan Corporate Income Tax decouples from federal IRC 168(k) bonus depreciation (MCL 206.607).",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-michigan/"
+    },
+    {
+      "state": "Minnesota",
+      "abbreviation": "MN",
+      "slug": "minnesota",
+      "state_income_tax_rate": "5.35% - 9.85%",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "1.02%",
+      "bonus_depreciation_note": "Minnesota uses static IRC conformity (lagged) and has historically not conformed to the current version of federal bonus depreciation under \u00a7168(k). Federal benefits are available, but Minnesota follows its own depreciation schedules. The high top rate of 9.85% plus a 1% net investment income surtax makes strategic planning critical.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-minnesota/"
+    },
+    {
+      "state": "Mississippi",
+      "abbreviation": "MS",
+      "slug": "mississippi",
+      "state_income_tax_rate": "4% flat",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "0.63%",
+      "bonus_depreciation_note": "Mississippi allows full expensing at the state level independently of federal policy, so the state deduction holds regardless of federal changes. The federal rate branches on acquisition date: 100% for qualified property acquired and placed in service after January 19, 2025, and 40% for property acquired before January 20, 2025 and placed in service in 2025. The state is also phasing down its income tax rate toward eventual elimination.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-mississippi/"
+    },
+    {
+      "state": "Missouri",
+      "abbreviation": "MO",
+      "slug": "missouri",
+      "state_income_tax_rate": "2% - 4.7%",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "0.88%",
+      "bonus_depreciation_note": "Missouri uses rolling IRC conformity and fully conforms to federal bonus depreciation under \u00a7168(k). Missouri also exempts capital gains from its income tax, creating a unique planning dynamic for cost segregation at disposition.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-missouri/"
+    },
+    {
+      "state": "Montana",
+      "abbreviation": "MT",
+      "slug": "montana",
+      "state_income_tax_rate": "4.7% - 5.65%",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "0.72%",
+      "bonus_depreciation_note": "Montana uses rolling IRC conformity and fully conforms to federal bonus depreciation under \u00a7168(k). The state recently reduced its top rate to 5.65% in 2026 with a further reduction to 5.4% scheduled for 2027.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-montana/"
+    },
+    {
+      "state": "Nebraska",
+      "abbreviation": "NE",
+      "slug": "nebraska",
+      "state_income_tax_rate": "2.46% - 4.55%",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "1.54%",
+      "bonus_depreciation_note": "Nebraska uses rolling IRC conformity and fully conforms to federal bonus depreciation under \u00a7168(k). The state also independently provides 100% R&E expensing. Top rate was significantly reduced to 4.55% in 2026, heading to 3.99% in 2027.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-nebraska/"
+    },
+    {
+      "state": "Nevada",
+      "abbreviation": "NV",
+      "slug": "nevada",
+      "state_income_tax_rate": "0%",
+      "bonus_depreciation_conformity": "No State Income Tax",
+      "property_tax_rate": "0.48%",
+      "bonus_depreciation_note": "Nevada levies no individual or corporate state income tax. Cost segregation tax savings flow directly through federal returns with no state depreciation adjustments.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-nevada/"
+    },
+    {
+      "state": "New Hampshire",
+      "abbreviation": "NH",
+      "slug": "new-hampshire",
+      "state_income_tax_rate": "0%",
+      "bonus_depreciation_conformity": "No State Income Tax",
+      "property_tax_rate": "1.86%",
+      "bonus_depreciation_note": "New Hampshire levies no individual wage or rental income tax (and repealed its interest and dividends tax effective 2025). However, business entities subject to the 7.5% Business Profits Tax decouple from federal IRC 168(k) bonus depreciation and track separate NH depreciation schedules.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-new-hampshire/"
+    },
+    {
+      "state": "New Jersey",
+      "abbreviation": "NJ",
+      "slug": "new-jersey",
+      "state_income_tax_rate": "1.4% - 10.75%",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "2.13%",
+      "bonus_depreciation_note": "New Jersey statutorily decoupled from federal IRC 168(k) bonus depreciation (N.J.S.A. 54:10A-4(k)(12) and N.J.S.A. 54A:5-1.2). Cost segregation delivers full federal bonus savings while accelerating New Jersey state deductions from 27.5 or 39 years into standard 5, 7, and 15-year MACRS lives.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-new-jersey/"
+    },
+    {
+      "state": "New Mexico",
+      "abbreviation": "NM",
+      "slug": "new-mexico",
+      "state_income_tax_rate": "1.5% - 5.9%",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "0.67%",
+      "bonus_depreciation_note": "New Mexico uses rolling IRC conformity and fully conforms to federal bonus depreciation under \u00a7168(k). Both federal and state benefits are available.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-new-mexico/"
+    },
+    {
+      "state": "New York",
+      "abbreviation": "NY",
+      "slug": "new-york",
+      "state_income_tax_rate": "4% - 10.9%",
+      "bonus_depreciation_conformity": "Partial Conformity",
+      "property_tax_rate": "1.40%",
+      "bonus_depreciation_note": "New York requires an addition modification for federal bonus depreciation, then allows a subtraction in subsequent years. This creates a timing difference, not a permanent difference, but requires careful state tax planning.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-new-york/"
+    },
+    {
+      "state": "North Carolina",
+      "abbreviation": "NC",
+      "slug": "north-carolina",
+      "state_income_tax_rate": "3.99% flat",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "0.70%",
+      "bonus_depreciation_note": "North Carolina does NOT conform to federal bonus depreciation. Like California, cost seg accelerates federal depreciation but state follows standard schedules. The state completed its rate phasedown to 3.99% on January 1, 2026.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-north-carolina/"
+    },
+    {
+      "state": "North Dakota",
+      "abbreviation": "ND",
+      "slug": "north-dakota",
+      "state_income_tax_rate": "1.95% - 2.5%",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "0.94%",
+      "bonus_depreciation_note": "North Dakota uses rolling IRC conformity and fully conforms to federal bonus depreciation under \u00a7168(k). The state has the lowest top income tax rate of any state that levies an income tax (2.5%).",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-north-dakota/"
+    },
+    {
+      "state": "Ohio",
+      "abbreviation": "OH",
+      "slug": "ohio",
+      "state_income_tax_rate": "0% - 3.5%",
+      "bonus_depreciation_conformity": "Partial Conformity",
+      "property_tax_rate": "1.36%",
+      "bonus_depreciation_note": "Ohio requires taxpayers to add back 5/6 of federal IRC 168(k) bonus depreciation in Year 1 and deduct that addback in five equal annual installments over the next five tax years (Ohio Rev. Code 5747.01(A)(20)).",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-ohio/"
+    },
+    {
+      "state": "Oklahoma",
+      "abbreviation": "OK",
+      "slug": "oklahoma",
+      "state_income_tax_rate": "2.5% - 4.5%",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "0.85%",
+      "bonus_depreciation_note": "Oklahoma allows full expensing at the state level independently of federal policy, so the state deduction holds regardless of federal changes. The federal rate branches on acquisition date: 100% for qualified property acquired and placed in service after January 19, 2025, and 40% for property acquired before January 20, 2025 and placed in service in 2025. The state also recently simplified its bracket structure to three brackets with a top rate of 4.5%.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-oklahoma/"
+    },
+    {
+      "state": "Oregon",
+      "abbreviation": "OR",
+      "slug": "oregon",
+      "state_income_tax_rate": "4.75% - 9.9%",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "0.82%",
+      "bonus_depreciation_note": "Oregon uses rolling IRC conformity and fully conforms to federal bonus depreciation under \u00a7168(k). The state has no sales tax, and the high top income tax rate of 9.9% makes cost segregation particularly impactful.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-oregon/"
+    },
+    {
+      "state": "Pennsylvania",
+      "abbreviation": "PA",
+      "slug": "pennsylvania",
+      "state_income_tax_rate": "3.07% flat",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "1.36%",
+      "bonus_depreciation_note": "Pennsylvania does NOT conform to federal bonus depreciation. State depreciation follows standard MACRS schedules without bonus.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-pennsylvania/"
+    },
+    {
+      "state": "Rhode Island",
+      "abbreviation": "RI",
+      "slug": "rhode-island",
+      "state_income_tax_rate": "3.75% - 5.99%",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "1.40%",
+      "bonus_depreciation_note": "Rhode Island uses rolling IRC conformity but has decoupled from federal bonus depreciation under \u00a7168(k). Federal benefits are fully available, but Rhode Island follows standard MACRS schedules at the state level.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-rhode-island/"
+    },
+    {
+      "state": "South Carolina",
+      "abbreviation": "SC",
+      "slug": "south-carolina",
+      "state_income_tax_rate": "0% - 6.4%",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "0.53%",
+      "bonus_depreciation_note": "South Carolina excludes federal IRC 168(k) bonus depreciation (S.C. Code Ann. 12-6-50(4)). Investors capture full federal bonus acceleration and faster 5, 7, and 15-year standard MACRS deductions for South Carolina tax purposes.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-south-carolina/"
+    },
+    {
+      "state": "South Dakota",
+      "abbreviation": "SD",
+      "slug": "south-dakota",
+      "state_income_tax_rate": "0%",
+      "bonus_depreciation_conformity": "No State Income Tax",
+      "property_tax_rate": "1.08%",
+      "bonus_depreciation_note": "South Dakota levies no individual or corporate state income tax. Cost segregation benefits flow purely through federal returns with no state depreciation tracking required.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-south-dakota/"
+    },
+    {
+      "state": "Tennessee",
+      "abbreviation": "TN",
+      "slug": "tennessee",
+      "state_income_tax_rate": "0%",
+      "bonus_depreciation_conformity": "No State Income Tax",
+      "property_tax_rate": "0.56%",
+      "bonus_depreciation_note": "Tennessee levies no individual state income tax, so individual investors capture pure federal acceleration. Business entities subject to Tennessee franchise and excise tax decouple from 100% federal bonus depreciation unless specifically conformed by state statute.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-tennessee/"
+    },
+    {
+      "state": "Texas",
+      "abbreviation": "TX",
+      "slug": "texas",
+      "state_income_tax_rate": "0%",
+      "bonus_depreciation_conformity": "No State Income Tax",
+      "property_tax_rate": "1.60%",
+      "bonus_depreciation_note": "Texas levies no individual state income tax, so individual and pass-through investors capture pure federal depreciation savings. Entity-level Texas franchise (margin) tax does not incorporate federal bonus depreciation.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-texas/"
+    },
+    {
+      "state": "Utah",
+      "abbreviation": "UT",
+      "slug": "utah",
+      "state_income_tax_rate": "4.5% flat",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "0.52%",
+      "bonus_depreciation_note": "Utah uses rolling IRC conformity and fully conforms to federal bonus depreciation under \u00a7168(k). The state recently reduced its flat rate to 4.5% in 2025. Both federal and state benefits are available.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-utah/"
+    },
+    {
+      "state": "Vermont",
+      "abbreviation": "VT",
+      "slug": "vermont",
+      "state_income_tax_rate": "3.35% - 8.75%",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "1.73%",
+      "bonus_depreciation_note": "Vermont decouples from federal IRC 168(k) bonus depreciation (32 V.S.A. 5811(21)). Cost segregation provides full federal bonus acceleration and shifts Vermont state depreciation from 27.5 or 39 years into 5, 7, and 15-year MACRS schedules.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-vermont/"
+    },
+    {
+      "state": "Virginia",
+      "abbreviation": "VA",
+      "slug": "virginia",
+      "state_income_tax_rate": "2% - 5.75%",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "0.80%",
+      "bonus_depreciation_note": "Virginia uses fixed-date IRC conformity that explicitly excludes federal IRC 168(k) bonus depreciation (Va. Code 58.1-301(B)(1)). Cost segregation delivers full federal bonus savings and accelerates Virginia state deductions across 5, 7, and 15-year standard MACRS schedules.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-virginia/"
+    },
+    {
+      "state": "Washington",
+      "abbreviation": "WA",
+      "slug": "washington",
+      "state_income_tax_rate": "0% (7% capital gains tax on gains >$270K)",
+      "bonus_depreciation_conformity": "No State Income Tax",
+      "property_tax_rate": "0.87%",
+      "bonus_depreciation_note": "Washington levies no individual wage or rental income tax, and real estate is statutorily exempt from Washington's 7% capital gains excise tax (RCW 82.87.050). Cost segregation depreciation benefits are purely federal.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-washington/"
+    },
+    {
+      "state": "West Virginia",
+      "abbreviation": "WV",
+      "slug": "west-virginia",
+      "state_income_tax_rate": "2.22% - 4.82%",
+      "bonus_depreciation_conformity": "Full Conformity",
+      "property_tax_rate": "0.49%",
+      "bonus_depreciation_note": "West Virginia uses static IRC conformity (current date) and fully conforms to federal bonus depreciation under \u00a7168(k). The state has been aggressively reducing its income tax rates, with the top rate now at 4.82%.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-west-virginia/"
+    },
+    {
+      "state": "Wisconsin",
+      "abbreviation": "WI",
+      "slug": "wisconsin",
+      "state_income_tax_rate": "3.5% - 7.65%",
+      "bonus_depreciation_conformity": "Non-Conforming",
+      "property_tax_rate": "1.51%",
+      "bonus_depreciation_note": "Wisconsin uses static IRC conformity (lagged) and has historically not conformed to the current version of federal bonus depreciation under \u00a7168(k). However, the state independently provides 100% R&E expensing. Federal cost seg benefits are available, but Wisconsin follows its own depreciation schedules at the state level.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-wisconsin/"
+    },
+    {
+      "state": "Wyoming",
+      "abbreviation": "WY",
+      "slug": "wyoming",
+      "state_income_tax_rate": "0%",
+      "bonus_depreciation_conformity": "No State Income Tax",
+      "property_tax_rate": "0.55%",
+      "bonus_depreciation_note": "Wyoming levies no individual or corporate state income tax. Cost segregation benefits flow directly through federal returns with zero state-level depreciation adjustments.",
+      "canonical_url": "https://freecostseg.com/resources/cost-segregation-wyoming/"
+    }
+  ]
+}

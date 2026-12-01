@@ -1,0 +1,26 @@
+component,category,macrs_recovery_period,rev_proc_87_56_class,irs_authority,relative_weight_tier,recapture_code_section
+Removable / Non-Structural Cabinets & Millwork,Interior Finishes,5-Year,57.0,IRC Sec. 168; Hospital Corp. of America v. Commissioner (non-structural only),Primary 5-Year Personal Property,Sec. 1245
+Wood Laminate & Vinyl Flooring,Interior Finishes,5-Year,57.0,IRC Sec. 168; Rev. Proc. 87-56 Asset Class 57.0,Primary 5-Year Personal Property,Sec. 1245
+Carpeting (Tack-Strip / Removable),Interior Finishes,5-Year,57.0,IRS Cost Segregation ATG; Rev. Proc. 87-56 Class 57.0,Primary 5-Year Personal Property,Sec. 1245
+Wood Flooring (Non-Structural / Removable),Interior Finishes,5-Year,57.0,IRS Cost Segregation ATG; Hospital Corp. of America,Primary 5-Year Personal Property,Sec. 1245
+Kitchen & Laundry Appliances,Equipment,5-Year,57.0,IRC Sec. 168(e)(3)(B); Rev. Proc. 87-56 Class 57.0,Core 5-Year Personal Property,Sec. 1245
+Driveways & Asphalt/Concrete Paving,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Core 15-Year Land Improvement,Sec. 1250
+Decorative Trim & Moldings,Interior Finishes,5-Year,57.0,IRS Cost Segregation ATG; Whiteco Industries Factors,Core 5-Year Personal Property,Sec. 1245
+Specialty Kitchen & Laundry Plumbing,Specialty Plumbing,5-Year,57.0,IRS ATG; Dedicated branch lines serving Sec. 1245 equipment,Core 5-Year Personal Property,Sec. 1245
+Dedicated Appliance Electrical Circuits,Specialty Electrical,5-Year,57.0,Scott Paper Co. v. Commissioner; IRS Cost Segregation ATG,Secondary 5-Year Personal Property,Sec. 1245
+Exterior Fencing & Perimeter Gates,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250
+"Sidewalks, Curbs & Walkways",Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250
+Swimming Pools & Pool Decking,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 (when present),Secondary 15-Year Land Improvement,Sec. 1250
+Window Treatments & Blinds,Furnishings,5-Year,57.0,IRS Cost Segregation ATG; Tangible Personal Property,Secondary 5-Year Personal Property,Sec. 1245
+Brick & Stone Exterior Paving / Patios,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250
+Decorative Fireplaces & Surrounds,Interior Specialties,5-Year,57.0,IRS Cost Segregation ATG; Non-structural decorative unit,Secondary 5-Year Personal Property,Sec. 1245
+"Landscaping, Shrubbery & Irrigation",Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250
+Site Pole Lighting & Signage,Site Improvements,15-Year,00.3,Whiteco Industries v. Commissioner; Asset Class 00.3,Secondary 15-Year Land Improvement,Sec. 1250
+Storm Drainage & Detention Ponds,Site Improvements,15-Year,00.3,Rev. Proc. 87-56 Asset Class 00.3 Land Improvements,Secondary 15-Year Land Improvement,Sec. 1250
+Qualified Improvement Property (QIP),Commercial Interior,15-Year,QIP,IRC Sec. 168(e)(6) & 168(e)(3)(E)(vii) (Nonresidential),Commercial Tier 1,Sec. 1250
+Car Wash Tunnel & Motor Fuel Outlet Shell,Specialty Commercial,15-Year,57.1,IRC Sec. 168(e)(3)(E)(iii); Rev. Proc. 97-10,Specialty Tier 1,Sec. 1250
+"Car Wash Conveyor, Blowers & Water Skids",Specialty Equipment,5-Year,57.0,Rev. Proc. 87-56 Asset Class 57.0,Specialty Tier 1,Sec. 1245
+Medical/Dental Dedicated Vacuum & Gas Lines,Specialty MEP,5-Year,57.0,Hospital Corp. of America; Asset Class 57.0,Specialty Tier 1,Sec. 1245
+Office Furniture & Movable Partitions,Furnishings,7-Year,00.11,Rev. Proc. 87-56 Asset Class 00.11 Office Furniture,Commercial Tier 2,Sec. 1245
+"Security Cameras, Access Control & Data Cabling",Low-Voltage Systems,5-Year,57.0,IRS Cost Segregation ATG; Tangible Personal Property,Commercial Tier 2,Sec. 1245
+"Structural Shell, Roof, Foundation & General HVAC",Building Structure,27.5-Year / 39-Year,Real Property,IRC Sec. 168(c) Residential / Nonresidential Real Property,Long-Life Remainder,Sec. 1250
