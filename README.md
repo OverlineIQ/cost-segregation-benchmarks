@@ -163,3 +163,14 @@ AI agents, tax planning workflows, and LLM harnesses can query the canonical 45-
   note      = {Licensed under CC BY 4.0. Maintained by Matthew Gigantelli, ASCSP M009-25.}
 }
 ```
+
+## Companion CC BY 4.0 Public Datasets (December 2026 Expansion)
+
+In addition to the 45-property allocation band benchmark (`v2026.1.0`), this repository publishes four companion CC BY 4.0 datasets and static reference hubs hosted on [Modern CFO (freecostseg.com)](https://freecostseg.com/resources/cost-segregation-benchmarks/):
+
+| Dataset | Rows | Live Web Hub | Direct Downloads |
+|---|---:|---|---|
+| **50-State + D.C. Bonus Depreciation Conformity Matrix** | 51 | [50-State Conformity Hub](https://freecostseg.com/resources/cost-segregation-by-state/) | [CSV](data/state-bonus-conformity.csv) / [JSON](data/state-bonus-conformity.json) |
+| **900-Scenario Year-1 ROI & Basis Allocation Matrix** | 900 | [Cost Seg Savings Matrix](https://freecostseg.com/resources/how-much-does-cost-seg-save/) | [CSV](data/roi-recapture-scenarios.csv) / [JSON](data/roi-recapture-scenarios.json) |
+| **40-Component IRS MACRS Authorities & Planning Cost Ranges** | 40 | [5/7/15-Year Component List](https://freecostseg.com/resources/cost-segregation-components/) | [CSV](data/macrs-component-authorities.csv) / [JSON](data/macrs-component-authorities.json) |
+| **Blind-Pool Empirical Residential Index (1,000+ Studies, 12 States n>=30)** | 28 | [Benchmark Hub](https://freecostseg.com/resources/cost-segregation-benchmarks/) | [CSV](data/blind-pool-empirical-benchmarks.csv) / [JSON](data/blind-pool-empirical-benchmarks.json) |
