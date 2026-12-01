@@ -242,8 +242,8 @@
       "component": "Movable / Portable Storage Sheds",
       "category": "Accessory Structures",
       "macrs_recovery_period": "7-Year",
-      "rev_proc_87_56_class": "00.11",
-      "irs_authority": "IRC Sec. 168(e)(3)(C); Non-permanent movable outbuildings",
+      "rev_proc_87_56_class": "7-Yr Default",
+      "irs_authority": "IRC Sec. 168(e)(3)(C); Non-permanent portable outbuilding (facts & circumstances)",
       "relative_weight_tier": "Overlooked 7-Year Personal Property",
       "recapture_code_section": "Sec. 1245",
       "typical_installed_cost_range": "$1,500 to $8,500 / movable unit"
@@ -262,18 +262,18 @@
       "component": "Ceiling Fans & Decorative Accent Lighting",
       "category": "Specialty Electrical",
       "macrs_recovery_period": "5-Year",
-      "rev_proc_87_56_class": "57.0",
+      "rev_proc_87_56_class": "57.0 / Res. 5-Yr",
       "irs_authority": "IRS Cost Segregation ATG; Decorative & non-structural fixtures",
       "relative_weight_tier": "Common 5-Year Personal Property",
       "recapture_code_section": "Sec. 1245",
       "typical_installed_cost_range": "$250 to $900 / fixture installed"
     },
     {
-      "component": "Security Systems, Access Control & Intercom/Sound",
+      "component": "Dedicated Security Cameras, Intercom & Sound Systems",
       "category": "Low-Voltage Systems",
       "macrs_recovery_period": "5-Year",
-      "rev_proc_87_56_class": "57.0",
-      "irs_authority": "IRS Cost Segregation ATG; Tangible Personal Property",
+      "rev_proc_87_56_class": "57.0 / Res. 5-Yr",
+      "irs_authority": "IRS Cost Segregation ATG; Non-structural dedicated low-voltage systems (excludes building-wide life-safety)",
       "relative_weight_tier": "Common 5-Year Personal Property",
       "recapture_code_section": "Sec. 1245",
       "typical_installed_cost_range": "$1,500 to $12,000+ / system"
