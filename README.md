@@ -1,5 +1,7 @@
 # Modern CFO Cost Segregation Allocation Benchmarks (v2026.1.0)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-overlineiq-cost-segregation-benchmarks-e01f11d0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-overlineiq-cost-segregation-benchmarks-e01f11d0)
+
 [![M8ven Score](https://m8ven.ai/badge/mcp/overlineiq/cost-segregation-benchmarks)](https://m8ven.ai/mcp/overlineiq/cost-segregation-benchmarks?s=readme)
 
 Release: **2026.1.0**
